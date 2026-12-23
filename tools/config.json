@@ -1,0 +1,33 @@
+{
+ "n": 3964,
+ "name": "Side Income Guide",
+ "function": "interactive guide to side income with worked examples, common traps and frequently asked questions",
+ "palette": "#fde68a",
+ "layout": "dial",
+ "port": 39640,
+ "defaults": [
+  1000.0,
+  0.67,
+  12.0,
+  10.0
+ ],
+ "result": [
+  1083.43,
+  83.43,
+  120.0,
+  1080.4
+ ],
+ "inputs": [
+  "Worked example amount",
+  "Monthly rate in the example (%)",
+  "Months in the example",
+  "Monthly fee in the example"
+ ],
+ "outputs": [
+  "Example final amount (compound)",
+  "Interest part of the example",
+  "Fees over the example",
+  "Simple-interest comparison"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 100 L46 34 L68 70 L84 46 L112 100Z\" fill=\"#fde68a\"/><circle cx=\"92\" cy=\"24\" r=\"11\" fill=\"#fde68a\" opacity=\".7\"/></svg>"
+}
